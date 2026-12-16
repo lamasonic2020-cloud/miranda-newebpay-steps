@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>藍新金流申請步驟</title>
+<meta name="claude:search" content="給商號負責人照著做的藍新金流 NewebPay 企業會員申請步驟。先備齊文件，再依序註冊會員、建立商店、申請信用卡分期與定期定額，最後把金鑰交給網站製作人。每一步可以打勾，要填的資料可以一鍵複製。米色與深綠配色的單頁清單。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 版面：單欄清單，左側步驟編號，照 Miranda 官網的香檳米、咖啡、深綠 */
+:root{
+  --bg:#fffdf9; --paper:#f7f1e8; --ink:#1d1814; --soft:#5a4d43; --line:#e7dccd;
+  --accent:#2f5a3c; --accent-ink:#ffffff; --warn-bg:#fff3c4; --warn-ink:#6b4e00;
+  --display:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;
+  --body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#171310; --paper:#221c17; --ink:#f3ebe0; --soft:#c2b4a5; --line:#3a3028;
+    --accent:#8fc49e; --accent-ink:#10200f; --warn-bg:#3d3212; --warn-ink:#f1d98a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#171310; --paper:#221c17; --ink:#f3ebe0; --soft:#c2b4a5; --line:#3a3028;
+  --accent:#8fc49e; --accent-ink:#10200f; --warn-bg:#3d3212; --warn-ink:#f1d98a;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85;letter-spacing:.02em}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px;display:flex;flex-direction:column;gap:36px}
+h1{font-family:var(--display);font-weight:900;font-size:30px;line-height:1.35;text-wrap:balance}
+h2{font-family:var(--display);font-size:21px;line-height:1.4;text-wrap:balance}
+h3{font-size:16px;font-weight:700;margin-top:6px}
+p,li{color:var(--soft)}
+a{color:var(--accent)}
+.lead{margin-top:10px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.meta span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:2px 14px;font-size:14px;color:var(--soft)}
+.progress{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--soft);display:flex;align-items:center;gap:12px;z-index:2}
+.bar{flex:1;height:6px;background:var(--paper);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+@media (prefers-reduced-motion: reduce){.bar i{transition:none}}
+section{display:flex;flex-direction:column;gap:14px}
+.step{display:flex;gap:14px;align-items:baseline}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;display:grid;place-items:center;font-variant-numeric:tabular-nums;transform:translateY(4px)}
+ul.todo{list-style:none;display:flex;flex-direction:column;gap:4px}
+ul.todo label{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer}
+ul.todo input{flex:none;width:20px;height:20px;margin-top:5px;accent-color:var(--accent)}
+ul.todo input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ul.todo span{color:var(--ink)}
+ul.todo small{display:block;color:var(--soft);font-size:14px;line-height:1.7}
+ul.todo input:checked + span{opacity:.55;text-decoration:line-through}
+.fields{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.field{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.field:last-child{border-bottom:0}
+.field dt{flex:0 0 8.5em;color:var(--soft);font-size:14px}
+.field dd{flex:1 1 12em;min-width:0;color:var(--ink);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.copy{flex:none;font:inherit;font-size:13px;border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;padding:1px 12px;cursor:pointer}
+.copy:hover{background:var(--accent);color:var(--accent-ink)}
+.copy:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:12px;padding:12px 14px;font-size:15px}
+.note b{color:inherit}
+ol.ask{padding-left:1.4em;display:flex;flex-direction:column;gap:6px}
+footer{font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>藍新金流申請步驟</h1>
+    <p class="lead">Miranda，照這一頁從上做到下，官網就能開始刷卡收款。每做完一項就打勾，進度會記在這台裝置上。</p>
+    <div class="meta"><span>填寫約 20 分鐘</span><span>審核約 3 到 10 個工作天</span><span>申請本身不用錢</span></div>
+  </header>
+
+  <div class="progress" aria-live="polite"><span id="count">完成 0 / 0</span><div class="bar"><i id="fill"></i></div></div>
+
+  <section>
+    <div class="step"><span class="num">0</span><h2>先把這些東西放在手邊</h2></div>
+    <ul class="todo">
+      <li><label><input type="checkbox" id="c01"><span>負責人身分證，正面和反面各拍一張<small>四個角都要入鏡，字要清楚，不要反光。</small></span></label></li>
+      <li><label><input type="checkbox" id="c02"><span>商業登記的證明文件<small>商業登記核准函或商業登記抄本，拍照或掃描都可以。文件上沒有印統一編號的話，另外準備統一編號編配通知書。</small></span></label></li>
+      <li><label><input type="checkbox" id="c03"><span>收款用的銀行存摺封面<small>之後藍新會把錢撥到這個帳戶。帳戶戶名要是「米蘭達顧問工作室」或負責人本人。</small></span></label></li>
+      <li><label><input type="checkbox" id="c04"><span>收得到簡訊的手機，和一個常用的 Email<small>註冊時要收驗證碼，之後藍新的通知也寄到這裡。</small></span></label></li>
+    </ul>
+    <p class="note">實際要上傳哪些文件，以藍新申請畫面列出的為準。畫面上多要一樣東西，就照畫面補。</p>
+  </section>
+
+  <section>
+    <div class="step"><span class="num">1</span><h2>註冊藍新的企業會員</h2></div>
+    <ul class="todo">
+      <li><label><input type="checkbox" id="c11"><span>打開藍新金流官網，按右上角的「註冊」<small>網址是 <a href="https://www.newebpay.com/" target="_blank" rel="noopener">www.newebpay.com</a></small></span></label></li>
+      <li><label><input type="checkbox" id="c12"><span>會員類型選「企業會員」<small>不要選個人會員。個人會員的收款額度很低，年訂閱賣幾筆就滿了。</small></span></label></li>
+      <li><label><input type="checkbox" id="c13"><span>讀完會員條款後按同意，自己設定帳號和密碼<small>密碼請自己記好，不要傳給任何人，包含 Cody。</small></span></label></li>
+      <li><label><input type="checkbox" id="c14"><span>填企業資料，下面的內容可以直接複製貼上</span></label></li>
+    </ul>
+    <dl class="fields">
+      <div class="field"><dt>企業名稱</dt><dd>米蘭達顧問工作室</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>統一編號</dt><dd>92753688</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>組織類型</dt><dd>獨資（商號）</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>資本額</dt><dd>200000</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>核准設立日期</dt><dd>2023 年 11 月 15 日（民國 112 年）</dd></div>
+      <div class="field"><dt>代表人、登記地址</dt><dd>照商業登記文件上的字填，一個字都不要改</dd></div>
+    </dl>
+    <ul class="todo">
+      <li><label><input type="checkbox" id="c15"><span>上傳步驟 0 準備的文件，完成手機和 Email 驗證<small>代表人姓名要和身分證、商業登記完全一樣，不一樣會被退件。</small></span></label></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="step"><span class="num">2</span><h2>建立商店</h2></div>
+    <p>會員註冊好之後登入，在會員中心找「商店管理」，新增一間商店。這一步藍新會去看官網，所以網址要填對。</p>
+    <dl class="fields">
+      <div class="field"><dt>商店名稱</dt><dd>Miranda's Massage School</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>商店網址</dt><dd>https://miranda-massage-school.pages.dev</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>販售商品類型</dt><dd>線上課程、教育學習（選單裡最接近的一項）</dd></div>
+      <div class="field"><dt>商品說明</dt><dd>專業手技線上課程訂閱。月訂閱每月 6,500 元，年訂閱每年 65,000 元。付款後開通線上教室觀看，不寄送實體商品。</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>客服信箱</dt><dd>founder733733@gmail.com</dd><button class="copy" type="button">複製</button></div>
+      <div class="field"><dt>退換貨說明網址</dt><dd>https://miranda-massage-school.pages.dev/policy#refund</dd><button class="copy" type="button">複製</button></div>
+    </dl>
+    <ul class="todo">
+      <li><label><input type="checkbox" id="c21"><span>填完上面的商店資料</span></label></li>
+      <li><label><input type="checkbox" id="c22"><span>收款方式勾「信用卡一次付清」<small>ATM、超商代碼這些不用勾，官網只收信用卡。</small></span></label></li>
+      <li><label><input type="checkbox" id="c23"><span>填收款銀行帳戶，送出商店審核<small>銀行帳號請自己輸入。</small></span></label></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="step"><span class="num">3</span><h2>加開分期和定期定額</h2></div>
+    <p>這兩個功能通常要等信用卡一次付清審核通過後才能申請。如果建立商店時畫面上已經可以勾，就一起勾。</p>
+    <ul class="todo">
+      <li><label><input type="checkbox" id="c31"><span>申請「信用卡分期」，期數選 3、6、12 期<small>年訂閱會用到。</small></span></label></li>
+      <li><label><input type="checkbox" id="c32"><span>申請「信用卡定期定額」<small>這項最重要。月訂閱每個月自動扣款就是靠它，沒開的話月訂閱不能賣。</small></span></label></li>
+    </ul>
+    <h3>找不到在哪裡申請時，問藍新客服這三件事</h3>
+    <ol class="ask">
+      <li>我要開信用卡定期定額，要在哪裡申請？有額外的條件或費用嗎？</li>
+      <li>我的年訂閱一筆 65,000 元，企業會員每個月的收款上限是多少？不夠的話怎麼調高？</li>
+      <li>信用卡 3、6、12 期的手續費各是多少？</li>
+    </ol>
+    <p>客服的聯絡方式在藍新官網最下面。第 3 題的答案請告訴 Cody，分期費率太高的話可以只開 3 期。</p>
+  </section>
+
+  <section>
+    <div class="step"><span class="num">4</span><h2>等審核，然後通知 Cody</h2></div>
+    <ul class="todo">
+      <li><label><input type="checkbox" id="c41"><span>送出後留意 Email 和手機<small>藍新要求補資料時會來信。常見的是要求官網補上電話或地址，收到就把信截圖傳給 Cody，他會改官網。</small></span></label></li>
+      <li><label><input type="checkbox" id="c42"><span>審核通過後，跟 Cody 說「藍新過了」<small>進度可以在「商店管理」的商店詳細資料裡看。</small></span></label></li>
+      <li><label><input type="checkbox" id="c43"><span>和 Cody 約時間，一起把金鑰填進官網後台<small>商店詳細資料裡有三組資料：商店代號、HashKey、HashIV。這三組等同收款的鑰匙，不要用 LINE 或 Email 傳，約視訊或當面，由你自己貼進後台。</small></span></label></li>
+    </ul>
+    <p class="note"><b>三件事不要做：</b>不要把藍新的密碼給別人；不要把 HashKey、HashIV 貼在聊天室；審核期間不要更改官網上的價格和退費說明。</p>
+  </section>
+
+  <footer>這份步驟依藍新公開的申請教學整理，藍新的畫面和用字可能已經更新。畫面和這裡寫的不一樣時，以藍新的畫面為準，或截圖問 Cody。</footer>
+</main>
+<script>
+const boxes = [...document.querySelectorAll('ul.todo input')];
+const KEY = 'newebpay-apply-steps';
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+function render(){
+  const done = boxes.filter(b => b.checked).length;
+  document.getElementById('count').textContent = `完成 ${done} / ${boxes.length}`;
+  document.getElementById('fill').style.width = (done / boxes.length * 100) + '%';
+}
+boxes.forEach(b => {
+  b.checked = !!saved[b.id];
+  b.addEventListener('change', () => {
+    saved[b.id] = b.checked;
+    try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+    render();
+  });
+});
+render();
+document.querySelectorAll('.copy').forEach(btn => btn.addEventListener('click', async () => {
+  const text = btn.previousElementSibling.textContent.trim();
+  try { await navigator.clipboard.writeText(text); btn.textContent = '已複製'; }
+  catch (e) { btn.textContent = '請長按文字複製'; }
+  setTimeout(() => btn.textContent = '複製', 1600);
+}));
+</script>
+</body>
+</html>
